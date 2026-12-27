@@ -51,3 +51,6 @@ Testing Instructions
 6. Search for existing and unknown patients.
 7. Test an empty waiting queue.
 8. Select option 9 to compare Priority Queue and FIFO Queue using 100, 1000, and 10000 patients.
+## GitHub Repository
+
+https://github.com/ilaydasydn/HospitalPrioritySystem
