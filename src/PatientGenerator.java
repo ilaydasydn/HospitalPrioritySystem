@@ -28,4 +28,27 @@ public class PatientGenerator {
 
         return patients;
     }
+    public static void main(String[] args)
+            throws java.io.IOException {
+
+        Patient[] patients = generatePatients(100);
+
+        try (java.io.PrintWriter writer =
+                     new java.io.PrintWriter("patients.csv")) {
+
+            writer.println("ID,Name,Urgency,ArrivalTime,Status");
+
+            for (Patient p : patients) {
+                writer.println(
+                        p.getId() + "," +
+                                p.getName() + "," +
+                                p.getUrgency() + "," +
+                                p.getArrivalTime() + "," +
+                                p.getStatus()
+                );
+            }
+        }
+
+        System.out.println("Dataset created successfully.");
+    }
 }
